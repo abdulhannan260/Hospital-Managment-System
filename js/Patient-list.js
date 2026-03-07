@@ -31,7 +31,7 @@ function renderPatients() {
 <td data-label="Actions">
 
 <a href="patient-profile.html?id=${p.id}" class="action-btn view-btn">View Profile</a>
-<a href="book-appointment.html?patientId=${p.id}" class="action-btn book-btn">Book Appointment</a>
+<a href="Book-appointment.html?patientId=${p.id}" class="action-btn book-btn">Book Appointment</a>
 <button class="action-btn update-btn" onclick="updatePatient(${index})">Update</button>
 <button class="action-btn delete-btn" onclick="deletePatient(${index})">Delete</button>
 

@@ -23,3 +23,26 @@ document.getElementById('patientForm').addEventListener('submit', function (e) {
     alert('Patient added successfully!');
     window.location.href = 'Patient-list.html';
 });
+
+// Logout Code html
+const logoutBtn = document.getElementById("logoutBtn");
+
+if (logoutBtn) {
+
+    logoutBtn.addEventListener("click", function (e) {
+
+        e.preventDefault();
+
+        // sirf logged in user delete karega
+        localStorage.removeItem("loggedInUser");
+
+        // agar sab data delete karna ho to
+        // localStorage.clear();
+
+        alert("Logout Successfully");
+
+        window.location.href = "login.html";
+
+    });
+
+}

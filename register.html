@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -65,7 +66,11 @@
                     <input type="hidden" id="role" value="patient">
                 </div>
 
-                <button type="submit" class="btn">Sign Up</button>
+                <button type="submit" class="btn" id="signupBtn">Sign Up</button>
+
+                <div id="signupLoader" style="display:none; text-align:center; margin-top:10px;">
+                    Creating Account...
+                </div>
             </form>
 
             <div class="link">
@@ -76,9 +81,9 @@
 
     <!-- Footer -->
     <footer>
-        <p>& Copy 2026 Hospital Management System</p>
+        <p>& Copy; 2026 Hospital Management System</p>
     </footer>
 
-    <script src="js/register.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
