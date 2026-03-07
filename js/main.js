@@ -112,7 +112,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 const email = document.getElementById('email').value.trim();
                 const password = document.getElementById('password').value;
 
-                let users = JSON.parse(localStorage.getItem('users')) || [];
+                let users = JSON.parse(localStorage.getItem('signupUsers')) || [];
 
                 const user = users.find(
                     u => u.email === email && u.password === password
@@ -133,11 +133,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 alert("Login Successful");
 
-                window.location.href = "index.html";
+                window.location.href = "addPatient.html";
 
             }, 1500);
 
         });
+
     }
 
 });

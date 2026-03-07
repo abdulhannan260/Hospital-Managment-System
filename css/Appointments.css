@@ -100,8 +100,8 @@ table {
 }
 
 thead th {
-    background: #1e40af;
-    color: white;
+    background: #17285e;
+    color: rgb(255, 255, 255);
     padding: 1.2rem;
     font-weight: 600;
     text-transform: uppercase;

@@ -26,9 +26,7 @@ document.getElementById('patientForm').addEventListener('submit', function (e) {
 
 // Logout Code html
 const logoutBtn = document.getElementById("logoutBtn");
-
 if (logoutBtn) {
-
     logoutBtn.addEventListener("click", function (e) {
 
         e.preventDefault();
@@ -44,5 +42,4 @@ if (logoutBtn) {
         window.location.href = "login.html";
 
     });
-
 }
