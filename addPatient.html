@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addPatient- Hospital</title>
+    <link rel="stylesheet" href="css/addPatient.css">
+</head>
+<body>
+    <header>
+        <div class="Logo">Hospital</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Patient-list.html">Patients</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+        <!-- Humburger Menu -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <!-- addPatients Form -->
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2>Add New Patient</h2>
+            <p>Enter patient details below</p>
+        </div>
+        <div class="auth-body" style="padding:2.5rem 2.8rem;">
+            <form id="patientForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Ahmed Khan" required>
+                </div>
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" placeholder="35" required>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" required>
+                        <option value="">Select</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Contact Number</label>
+                    <input type="tel" id="contact" placeholder="03xx-xxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" placeholder="House #, Street, Area, City"></textarea>
+                </div>
+                <button type="submit" class="btn">Add Patient</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="js/addPatient.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>Hospital Management System</title>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="Logo">Hospital</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <div class="dropdown">
+        <a href="#">dropdown <i class="fas fa-chevron-down" style="font-size:0.8rem; margin-left:6px;"> </i></a>
+        <div class="dropdown-content">
+          <a href="addPatient.html"><i class="fas fa-user-plus"></i> Add New Patient</a>
+          <a href="Patient-list.html"><i class="fas fa-users"></i> Patient List</a>
+          <a href="patient-profile.html"><i class="fas fa-user"></i> Patient Profile</a>
+          <a href="Appointments.html"><i class="fas fa-calendar-check"></i> Appointments</a>
+          <a href="Book-appointment.html"><i class="fas fa-calendar-plus"></i> Book Appointment</a>
+          <a href="Prescriptions.html"><i class="fas fa-prescription"></i> Prescriptions</a>
+          <a href="Medical-history.html"><i class="fas fa-history"></i> Medical History</a>
+          <a href="Doctor-schedule.html"><i class="fas fa-stethoscope"></i> Doctor Schedule</a>
+        </div>
+      </div>
+    </ul>
+    <!-- Humburger Menu -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Smart Hospital Management System</h1>
+    <p>Secure patient records, easy appointment booking,
+      digital prescriptions and complete medical history timeline
+      all in one modern platform.</p>
+    <div>
+      <a href="register.html" class="btn">Get Started To Signup</a>
+      <a href="login.html" class="btn btn-outline">Login to Dashboard</a>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2 class="section-title">Core Features</h2>
+
+    <div class="cards">
+      <div class="card">
+        <!-- <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1579684384363-3c6a6d1f88e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div> -->
+        <div class="card-body">
+          <h3>Secure Authentication</h3>
+          <p>Role-based access (Admin, Doctor, Receptionist, Patient) with modern auth system.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <!-- <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1512678080530-7760d81faba2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div> -->
+        <div class="card-body">
+          <h3>Patient Management</h3>
+          <p>Add, edit, view profiles and complete medical history in timeline view.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <!-- <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1584982751601-97dcc096659c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div> -->
+        <div class="card-body">
+          <h3>Appointments & Prescriptions</h3>
+          <p>Book, cancel, update status + generate & download PDF prescriptions easily.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>& Copy 2026 Hospital Management System</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

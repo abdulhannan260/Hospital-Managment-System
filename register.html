@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital-Sign up</title>
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <div class="Logo">Hospital</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+        <!-- Humburger Menu -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Sign Up Form -->
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2>Create Your Account</h2>
+            <p>Join MediCare Hospital Management System</p>
+        </div>
+
+        <div class="auth-body">
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Dr. Ahmed Khan / Sara Malik" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Your Role</label>
+                    <div class="role-selection">
+                        <div class="role-option" data-role="patient">
+                            <i class="fas fa-user"></i>
+                            <div>Patient</div>
+                        </div>
+                        <div class="role-option" data-role="doctor">
+                            <i class="fas fa-stethoscope"></i>
+                            <div>Doctor</div>
+                        </div>
+                        <div class="role-option" data-role="receptionist">
+                            <i class="fas fa-user-tie"></i>
+                            <div>Receptionist</div>
+                        </div>
+                    </div>
+                    <input type="hidden" id="role" value="patient">
+                </div>
+
+                <button type="submit" class="btn">Sign Up</button>
+            </form>
+
+            <div class="link">
+                Already have an account? <a href="login.html">Login here</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

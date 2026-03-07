@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments- Hospital</title>
+    <link rel="stylesheet" href="css/Appointments.css">
+</head>
+<body>
+    <header>
+    <div class="Logo">Hospital</div>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Patient-list.html">Patients</a></li>
+        <li><a href="Appointments.html">Appointments</a></li>
+        <li><a href="Prescriptions.html">Prescriptions</a></li>
+        <li><a href="login.html">Logout</a></li>
+    </ul>
+    <!-- Humburger Menu -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </header>
+
+    <div class="container">
+    <h2>Today's & Upcoming Appointments</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Patient</th>
+          <th>Doctor</th>
+          <th>Date & Time</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="appointmentsTable"></tbody>
+    </table>
+
+    <div id="noData" class="no-data" style="display:none;">No appointments scheduled yet.</div>
+</div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="js/Appointments.js"></script>
+</body>
+</html>
