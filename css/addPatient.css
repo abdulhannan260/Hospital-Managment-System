@@ -157,6 +157,10 @@ footer p {
 
 /* Responsive Right-to-Left Slide */
 @media screen and (max-width: 573px) {
+    header .Logo{
+        font-size: 2.2rem;
+    }
+
     .nav-links {
         position: fixed;
         top: 0;

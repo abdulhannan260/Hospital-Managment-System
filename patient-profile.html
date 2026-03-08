@@ -4,8 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>patient-profile-Hospital</title>
+    <link rel="stylesheet" href="css/patientProfile.css">
 </head>
 <body>
-    <h1>This page is a Working</h1>
+    <header>
+    <div class="Logo">Hospital</div>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Patient-list.html">Patients</a></li>
+        <li><a href="Appointments.html">Appointments</a></li>
+        <li><a href="login.html">Logout</a></li>
+    </ul>
+    <!-- Humburger Menu -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </header>
+
+    <!-- Hero Code Start  -->
+     <div class="container">
+    <div class="profile-card" id="profileInfo">
+      <h2>Patient Profile</h2>
+      <!-- Data JS se fill hoga -->
+    </div>
+
+    <h3>Medical History Timeline</h3>
+    <div id="timeline"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy; 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="js/patientProfile.js"></script>
 </body>
 </html>

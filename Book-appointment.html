@@ -4,8 +4,73 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Book-appointment-Hospital</title>
+    <link rel="stylesheet" href="css/Bookappointment.css">
 </head>
 <body>
-    <h1>This page is a Working</h1>
+    <header>
+        <div class="Logo">Hospital</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Patient-list.html">Patients</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Prescriptions.html">Prescriptions</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+        <!-- Humburger Menu -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Code Start  -->
+    <!-- Book Appointment Form -->
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2>Book Appointment</h2>
+            <p>Schedule a consultation for the patient</p>
+        </div>
+
+        <div class="auth-body">
+            <form id="apptForm">
+                <div class="form-group">
+                    <label for="patientId">Patient ID / Name</label>
+                    <input type="text" id="patientId" placeholder="Enter patient ID or full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="doctor">Select Doctor</label>
+                    <select id="doctor" required>
+                        <option value="">-- Choose Doctor --</option>
+                        <option value="Dr. Ahmed Khan">Dr. Ahmed Khan (General Physician)</option>
+                        <option value="Dr. Sara Malik">Dr. Sara Malik (Cardiologist)</option>
+                        <option value="Dr. Ali Hassan">Dr. Ali Hassan (Pediatrician)</option>
+                        <option value="Dr. Fatima Noor">Dr. Fatima Noor (Gynecologist)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dateTime">Date & Time</label>
+                    <input type="datetime-local" id="dateTime" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason / Symptoms</label>
+                    <textarea id="reason" placeholder="Briefly describe the symptoms or reason for visit..."
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy; 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="js/Bookappointment.js"></script>
 </body>
 </html>

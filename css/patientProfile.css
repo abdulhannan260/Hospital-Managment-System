@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,432;1,432&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+header {
+    background: #00075D;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    /* position: fixed; */
+    /* width: 100%; */
+}
+
+.Logo {
+    font-size: 2.8rem;
+    color: #ffffff;
+    font-weight: bolder;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-links li a:hover {
+    background: darkorange;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    z-index: 1;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Body Styling Start */
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 5%;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.profile-card h2 {
+    color: #1e40af;
+    margin-bottom: 1.5rem;
+}
+
+.profile-card p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.profile-card strong {
+    color: #1e40af;
+}
+
+.timeline-item {
+    border-left: 4px solid #10b981;
+    padding: 1.2rem 1.5rem;
+    margin: 1.5rem 0 1.5rem 1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 20px;
+    width: 16px;
+    height: 16px;
+    background: #10b981;
+    border-radius: 50%;
+}
+
+h3 {
+    color: #1e40af;
+    margin: 2rem 0 1rem;
+}
+
+/* Footer */
+footer {
+    background: #00075D;
+    color: #ffffff;
+    padding: 50px 30px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.5rem;
+}
+
+/* Responsive Right-to-Left Slide */
+@media screen and (max-width: 573px) {
+    header .Logo {
+        font-size: 2.2rem;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 250px;
+        background-color: #00073D;
+        display: flex;
+        flex-direction: column;
+        padding-top: 60px;
+        transform: translateX(100%);
+        /* Hidden off-screen */
+        transition: transform 0.3s ease;
+    }
+
+    .nav-links li {
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+        /* Slide in */
+    }
+
+    /* Hamburger Animation */
+    .hamburger.toggle span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.toggle span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+    }
+}
