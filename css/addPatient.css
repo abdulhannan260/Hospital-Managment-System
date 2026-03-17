@@ -13,7 +13,7 @@ body {
 header {
     background: #00075D;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     padding: 10px;
     /* position: fixed; */
@@ -72,7 +72,7 @@ header {
     margin: 60px auto;
     background: white;
     border-radius: 16px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
     overflow: hidden;
 }
 
@@ -110,6 +110,7 @@ textarea {
     font-size: 1rem;
     transition: all 0.3s;
     font-size: 1.2rem;
+    font-family: "Roboto Condensed", sans-
 }
 
 input:focus,
@@ -156,7 +157,7 @@ footer p {
 }
 
 /* Responsive Right-to-Left Slide */
-@media screen and (max-width: 573px) {
+@media screen and (max-width: 720px) {
     header .Logo{
         font-size: 2.2rem;
     }

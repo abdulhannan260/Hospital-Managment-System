@@ -13,15 +13,16 @@ body {
 header {
     background: #00075D;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     padding: 10px;
     position: fixed;
     width: 100%;
+    z-index: 1000;
 }
 
 .Logo {
-    font-size: 2.8rem;
+    font-size: 2.5rem;
     color: #ffffff;
     font-weight: bolder;
 }
@@ -54,7 +55,7 @@ header {
     flex-direction: column;
     cursor: pointer;
     gap: 5px;
-    z-index: 1;
+    z-index: 1001;
 }
 
 .hamburger span {
@@ -87,7 +88,7 @@ header {
 .dropdown-content {
     position: absolute;
     top: 110%;
-    left: 0;
+    left: -55%;
     background: white;
     min-width: 185px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
@@ -189,12 +190,15 @@ header {
     margin-bottom: 3rem;
     color: #1e40af;
     font-size: 2.8rem;
+    /* text-shadow: 5px 5px #111111; */
+    text-shadow: 3px 4px #00076D;
 }
 
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 2rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 }
 
 .card {
@@ -258,7 +262,7 @@ footer p {
 }
 
 /* Responsive Right-to-Left Slide */
-@media screen and (max-width: 573px) {
+@media screen and (max-width: 720px) {
     header .Logo{
         font-size: 2.2rem;
     }
@@ -311,7 +315,7 @@ footer p {
 
     .dropdown-content {
         position: absolute;
-        top: 110%;
+        top: 90%;
         left: 20%;
         background: white;
         min-width: 180px;

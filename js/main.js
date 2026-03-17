@@ -70,10 +70,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (userExists) {
                     alert("User Already Exists");
-
+                    // loader hide
                     signupLoader.style.display = "none";
+                    // button show
                     signupBtn.style.display = "block";
-
                     return;
                 }
 

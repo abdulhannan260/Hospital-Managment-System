@@ -13,7 +13,7 @@ body {
 header {
     background: #00075D;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     padding: 10px;
     /* position: fixed; */
@@ -75,7 +75,7 @@ header {
 .profile-card {
     background: white;
     border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
     padding: 2.5rem;
     margin-bottom: 2rem;
 }
@@ -132,7 +132,7 @@ footer p {
 }
 
 /* Responsive Right-to-Left Slide */
-@media screen and (max-width: 573px) {
+@media screen and (max-width: 720px) {
     header .Logo {
         font-size: 2.2rem;
     }

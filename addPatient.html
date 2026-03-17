@@ -58,7 +58,20 @@
                     <label for="address">Address</label>
                     <textarea id="address" placeholder="House #, Street, Area, City"></textarea>
                 </div>
-                <button type="submit" class="btn">Add Patient</button>
+                <button type="submit" class="btn" id="addPatientBtn">Add Patient</button>
+                <div id="addPatientLoader" style="
+                display:none; 
+                text-align:center; 
+                margin-top:10px;
+                background: #119468;
+                color: white;
+                border: none;
+                border-radius: 50px;
+                font-size: 1.1rem;
+                font-weight: bold;
+                padding: 14px;">
+                    Please Wait Creating addPatient...
+                </div>
             </form>
         </div>
     </div>
