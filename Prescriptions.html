@@ -4,8 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prescriptions-Hospital</title>
+    <link rel="stylesheet" href="css/Prescriptions.css">
 </head>
 <body>
-    <h1>This page is a Working</h1>
+    <header>
+        <div class="Logo">Hospital</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Patient-list.html">Patients</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Appointments.html">Prescriptions</a></li>
+            <li><a href="#" id="logoutBtn">Logout</a></li>
+        </ul>
+        <!-- Humburger Menu -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Code Start  -->
+    <div class="container">
+        <h2>Create & Download Prescription</h2>
+
+        <div class="prescription-form">
+            <form id="prescriptionForm">
+                <div class="form-group">
+                    <label for="patientId">Patient ID / Name</label>
+                    <input type="text" id="patientId" placeholder="Enter patient ID or name" required>
+                </div>
+                <div class="form-group">
+                    <label for="medicines">Medicines & Dosage</label>
+                    <textarea id="medicines"
+                        placeholder="e.g.\n1. Paracetamol 500mg - 1 tablet every 6 hours\n2. Amoxicillin 500mg - 1 capsule twice daily"
+                        required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Doctor's Notes / Instructions</label>
+                    <textarea id="notes" placeholder="Rest, plenty of fluids, follow-up in 5 days, etc."
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn" id="PrescriptionsBtn">Save Prescription</button>
+                <div id="PrescriptionsLoader" style="
+                display:none; 
+                text-align:center; 
+                margin-top:10px;
+                background: #119468;
+                color: white;
+                border: none;
+                border-radius: 50px;
+                font-size: 1.1rem;
+                font-weight: bold;
+                padding: 14px;">
+                    Please Wait Creating Save Prescriptions...
+                </div>
+            </form>
+
+            <button id="downloadBtn" class="btn download-btn" style="display:none;" onclick="generatePDF()">Download PDF
+                Prescription</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>& Copy; 2026 Hospital Management System</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+    <script src="js/Prescriptions.js"></script>
 </body>
 </html>

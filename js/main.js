@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-
     // -------------------------
     // Role Selection (Signup)
     // -------------------------
